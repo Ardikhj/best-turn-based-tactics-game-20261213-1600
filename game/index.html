@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanterns of the Saltmarsh — a turn-based tactics battle</title>
+<meta name="description" content="Lead five lantern-keepers against the Mire Host on a tidal marsh. Grid tactics with terrain cover, damage previews, abilities and an enemy AI.">
+<style>
+  html, body { margin: 0; height: 100%; background: #0a181c; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game {
+    width: min(100vw, 177.78vh);
+    aspect-ratio: 16 / 9;
+    flex: none;
+    display: block;
+    touch-action: none;
+    cursor: pointer;
+  }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lanterns of the Saltmarsh: a turn-based tactics game. Click a lantern-keeper to see its move and attack ranges, click a blue tile to move, click an enemy in red range to attack. Arrow keys and Enter also play; E ends the turn."></canvas>
+<p id="status" role="status" aria-live="polite">Lanterns of the Saltmarsh, a turn-based tactics battle on a tidal marsh. Objective: break the Mire Host or hold the Lantern Beacon for two turns.</p>
+<noscript><p style="color:#ffe9a8;font-family:sans-serif">This game needs JavaScript.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
